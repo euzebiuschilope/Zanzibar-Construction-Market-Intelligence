@@ -12,7 +12,24 @@
 This project examined purchasing behaviour, competitive dynamics and commercial opportunities within Zanzibar's construction sector.
 
 The research translated field observations, stakeholder interviews and quantitative data into practical recommendations for market penetration, product positioning and customer acquisition.
+## Power BI Dashboard Preview
 
+![Zanzibar Market Research Dashboard](zanzibar-survey.png)
+
+### Research Insights
+
+The survey captured 147 questionnaire responses across six professional groups within Zanzibar’s construction industry.
+
+- Site Managers — 35.4%
+- Engineers — 24.5%
+- Contractors — 21.8%
+- Real Estate Representatives — 10.2%
+- Consultants — 6.1%
+- Interior Designers — 2.0%
+
+Site managers, engineers and contractors collectively represented 81.6% of survey respondents, providing substantial insight into construction-site purchasing considerations.
+
+*Visualization adapted from the original Power BI research dashboard for public portfolio purposes.*
 ## Research Scope
 
 - 132 construction projects observed
